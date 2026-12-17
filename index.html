@@ -375,8 +375,15 @@ a.edition:hover::before { border-color: var(--accent); }
       <a href="#program">Program</a>
       <a href="#registration">Registration</a>
       <a href="#abstracts">Abstracts</a>
-      <a href="#venue">Venue</a>
-      <a href="#accommodation">Accommodation</a>
+      <div class="nav-item">
+        <a href="#venue" aria-haspopup="true">Travel <span class="caret" aria-hidden="true">▾</span></a>
+        <div class="subnav">
+          <a href="#venue">Venue</a>
+          <a href="#getting-here">Getting to Melbourne</a>
+          <a href="#accommodation">Accommodation</a>
+          <a href="#visas">Visas</a>
+        </div>
+      </div>
       <a href="#sponsorship">Sponsorship</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -402,8 +409,14 @@ a.edition:hover::before { border-color: var(--accent); }
         <li><a href="#program">Program</a></li>
         <li><a href="#registration">Registration</a></li>
         <li><a href="#abstracts">Abstracts</a></li>
-        <li><a href="#venue">Venue</a></li>
-        <li><a href="#accommodation">Accommodation</a></li>
+        <li><a href="#venue">Travel</a>
+          <ul class="sub">
+            <li><a href="#venue">Venue</a></li>
+            <li><a href="#getting-here">Getting to Melbourne</a></li>
+            <li><a href="#accommodation">Accommodation</a></li>
+            <li><a href="#visas">Visas</a></li>
+          </ul>
+        </li>
         <li><a href="#sponsorship">Sponsorship</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -564,8 +577,10 @@ a.edition:hover::before { border-color: var(--accent); }
         <a class="card" href="#program"><h3>Program</h3><p>Three days of plenary talks, a morning of parallel sessions, and the social program.</p></a>
         <a class="card" href="#registration"><h3>Registration</h3><p>Early-bird and normal fees for standard and student delegates.</p></a>
         <a class="card" href="#abstracts"><h3>Abstracts</h3><p>Guidelines for submitting contributed talks.</p></a>
-        <a class="card" href="#venue"><h3>Venue</h3><p>Monash College, 750 Collins Street, Docklands, and how to get there.</p></a>
+        <a class="card" href="#venue"><h3>Venue</h3><p>Monash College, 750 Collins Street, Docklands.</p></a>
+        <a class="card" href="#getting-here"><h3>Getting to Melbourne</h3><p>From the airport to the venue, and getting around the city.</p></a>
         <a class="card" href="#accommodation"><h3>Accommodation</h3><p>Where to stay in Docklands, South Wharf and the city centre.</p></a>
+        <a class="card" href="#visas"><h3>Visas</h3><p>Entry requirements for Australia and invitation letters.</p></a>
         <a class="card" href="#sponsorship"><h3>Sponsorship</h3><p>Ways for organisations to support PIC 2027.</p></a>
         <a class="card" href="#contact"><h3>Contact</h3><p>Conference secretariat and organising committee.</p></a>
       </div>
@@ -687,7 +702,7 @@ a.edition:hover::before { border-color: var(--accent); }
     <p>Registrations will be processed through Indico, on the <a href="https://indico.cern.ch/event/1752999/" target="_blank" rel="noopener">PIC 2027 Indico event page</a>.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#registration" aria-disabled="true" onclick="return false">Register now · opening soon</a>
-      <a class="btn btn-ghost" href="#contact">Request a visa invitation letter</a>
+      <a class="btn btn-ghost" href="#visas">Visas and invitation letters</a>
     </div>
   </div></header>
 
@@ -702,6 +717,7 @@ a.edition:hover::before { border-color: var(--accent); }
           <tbody>
             <tr><th scope="row">Standard<small>Academic and industry delegates</small></th><td><span class="tbc">AUD TBC</span></td><td><span class="tbc">AUD TBC</span></td></tr>
             <tr><th scope="row">Student<small>Enrolled students, proof required</small></th><td><span class="tbc">AUD TBC</span></td><td><span class="tbc">AUD TBC</span></td></tr>
+            <tr><th scope="row">Accompanying person<small>Including lunches/breaks and conference dinner. </small></th><td><span class="tbc">AUD TBC</span></td><td><span class="tbc">AUD TBC</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -713,13 +729,12 @@ a.edition:hover::before { border-color: var(--accent); }
             <li>Entry to all plenary and parallel sessions</li>
             <li>Lunch on each conference day</li>
             <li>Morning and afternoon refreshments</li>
-            <li>Conference dinner (Wednesday 22 September)</li>
+            <li>Conference dinner</li>
           </ul>
         </div>
         <div class="no">
           <h3>Not included</h3>
           <ul>
-            <li>Excursions. These are organised by the conference and booked separately.</li>
             <li>Accommodation and travel</li>
           </ul>
         </div>
@@ -732,7 +747,7 @@ a.edition:hover::before { border-color: var(--accent); }
       <p class="kicker">Policies</p>
       <h2>Before you register</h2>
       <div class="policy">
-        <div><h3>Letter of invitation</h3><p>Delegates who need an invitation letter for a visa application can request one from the secretariat. Check Australian visa requirements early, as processing times vary.</p></div>
+        <div><h3>Letter of invitation</h3><p>Delegates who need an invitation letter for a visa application can request one from the secretariat. See the <a href="#visas">Visas page</a> for what to include, and check Australian visa requirements early.</p></div>
         <div><h3>Payment methods</h3><p>Accepted payment methods will be listed when registration opens. <span class="tbc">TBC</span></p></div>
         <div><h3>Cancellation and refunds</h3><p>The refund schedule will be published when registration opens. <span class="tbc">TBC</span></p></div>
         <div><h3>Insurance</h3><p>Registration does not include travel or medical insurance. Delegates should arrange their own cover.</p></div>
@@ -741,7 +756,7 @@ a.edition:hover::before { border-color: var(--accent); }
         <h3>Conditions of registration</h3>
         <p>By registering for PIC 2027, delegates accept the following conditions.</p>
         <ul class="plain-list">
-          <li>The organisers reserve the right to change the dates, venue, program, speakers or social events, or to cancel the conference, if circumstances make this necessary.</li>
+          <li>The organisers reserve the right to change the venue, program, speakers or social events, or to cancel the conference, if circumstances make this necessary.</li>
           <li>If changes are made, registered delegates will be informed by email as soon as possible.</li>
           <li>Refunds are handled under the cancellation and refund policy above.</li>
           <li>The organisers are not responsible for travel, accommodation or other costs that delegates incur as a result of any change or cancellation. Delegates are encouraged to take out travel insurance.</li>
@@ -834,18 +849,7 @@ a.edition:hover::before { border-color: var(--accent); }
         <figure><img src="images/venue/Feature-Box-Melbourne-Train.jpg" alt="Melbourne city buildings" width="690" height="435" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Melbourne's city centre on the doorstep</figcaption></figure>
       </div>
       <p class="credit">Photos: Monash College.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <p class="kicker">Travel</p>
-      <h2>Arriving in Melbourne</h2>
-      <div class="travel">
-        <div><h3>From Melbourne Airport</h3><p>The SkyBus express runs from Melbourne Airport (MEL) to Southern Cross Station, about 300 m from the venue. Taxis and rideshare take around 30 minutes outside peak hours.</p></div>
-        <div><h3>By train</h3><p>Take any City Loop train to Southern Cross Station, then walk west along Collins Street. Regional V/Line services also arrive at Southern Cross.</p></div>
-        <div><h3>By tram</h3><p>Routes 11 and 48 run along Collins Street from the north and east of the city and stop right outside the building.</p></div>
-        <div><h3>By bus</h3><p>Routes 232, 235 and 237 stop directly in front of the building.</p></div>
-      </div>
+      <div class="callout"><b>Travelling to Melbourne?</b> See <a href="#getting-here">Getting to Melbourne</a> for directions from the airport and around the city, and <a href="#visas">Visas</a> for entry requirements.</div>
     </div>
   </section>
 </main>
@@ -867,7 +871,105 @@ a.edition:hover::before { border-color: var(--accent); }
         <article class="option"><span class="badge">Walk · 15 min</span><h3>South Wharf</h3><p>Larger hotels on the south bank of the Yarra River, a walk across the river to the venue.</p><p class="eg">e.g. Pan Pacific Melbourne, Novotel South Wharf</p></article>
         <article class="option"><span class="badge">Tram · 10–20 min</span><h3>Central Melbourne</h3><p>Stay anywhere along Collins Street and ride trams 11 or 48 to the door. Close to restaurants, laneways and the dinner venue.</p><p class="eg">Wide range of budgets</p></article>
       </div>
-      <div class="callout"><b>Booking tips.</b> Book early. No room blocks have been arranged yet <span class="tbc">TBC</span>. Check visa documentation well before travel. The hotels listed are examples, not endorsements.</div>
+      <div class="callout"><b>Booking tips.</b> Book early. No room blocks have been arranged yet <span class="tbc">TBC</span>. Check <a href="#visas">visa requirements</a> well before travel. The hotels listed are examples, not endorsements.</div>
+    </div>
+  </section>
+</main>
+
+<!-- ════════════════ GETTING TO MELBOURNE ════════════════ -->
+<main class="view" id="view-getting-here" data-view="getting-here" hidden>
+  <header class="page-head"><div class="wrap">
+    <p class="hero-eyebrow">PIC 2027 · Travel</p>
+    <h1>Getting to Melbourne</h1>
+    <p>How to reach Melbourne and the venue at 750 Collins Street, and how to get around the city.</p>
+  </div></header>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">Arriving by air</p>
+      <h2>Melbourne Airport</h2>
+      <p class="lede">Most international and interstate visitors arrive at Melbourne Airport (MEL) in Tullamarine, north-west of the city.</p>
+      <div class="travel">
+        <div><h3>SkyBus</h3><p>The SkyBus express runs from the airport terminals to Southern Cross Station, about 300 m from the venue.</p></div>
+        <div><h3>Taxi or rideshare</h3><p>Taxis and rideshare services leave from the terminal forecourts. The trip to Docklands takes around 30 minutes outside peak hours.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <p class="kicker">To the venue</p>
+      <h2>Getting to 750 Collins Street</h2>
+      <div class="travel">
+        <div><h3>From Melbourne Airport</h3><p>The SkyBus express runs from Melbourne Airport (MEL) to Southern Cross Station, about 300 m from the venue. Taxis and rideshare take around 30 minutes outside peak hours.</p></div>
+        <div><h3>By train</h3><p>Take any City Loop train to Southern Cross Station, then walk west along Collins Street. Regional V/Line services also arrive at Southern Cross.</p></div>
+        <div><h3>By tram</h3><p>Routes 11 and 48 run along Collins Street from the north and east of the city and stop right outside the building.</p></div>
+        <div><h3>By bus</h3><p>Routes 232, 235 and 237 stop directly in front of the building.</p></div>
+      </div>
+      <div class="callout">See the <a href="#venue">Venue page</a> for a map of the city centre with the venue marked.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">Getting around</p>
+      <h2>Public transport in Melbourne</h2>
+      <div class="travel">
+        <div><h3>Paying for travel</h3><p>Tap on and off trains, trams and buses with a Visa or Mastercard bank card or phone, or with a myki card.</p></div>
+        <div><h3>Free Tram Zone</h3><p>Tram travel within the city centre and Docklands is free. Check the zone boundary on the <a href="https://ptv.vic.gov.au/assets/PDFs/Maps/Network-maps/5b4a3efe80/PTV-Free-Tram-Zone-Map.pdf" target="_blank" rel="noopener">Free Tram Zone map</a>.</p></div>
+        <div><h3>Journey planning</h3><p>Plan trips and check timetables on the <a href="https://ptv.vic.gov.au" target="_blank" rel="noopener">Public Transport Victoria</a> website.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <p class="kicker">Good to know</p>
+      <h2>Practical information</h2>
+      <div class="travel">
+        <div><h3>Weather</h3><p>Late September is early spring, with typical daytime maximums around 17 °C and cool evenings. Bring layers and a light rain jacket.</p></div>
+        <div><h3>Time zone</h3><p>Melbourne is on Australian Eastern Standard Time (UTC+10) during the conference.</p></div>
+        <div><h3>Power</h3><p>Australia uses 230 V power with type I plugs (two angled flat pins).</p></div>
+        <div><h3>Emergencies</h3><p>Call 000 for police, fire or ambulance.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ════════════════ VISAS ════════════════ -->
+<main class="view" id="view-visas" data-view="visas" hidden>
+  <header class="page-head"><div class="wrap">
+    <p class="hero-eyebrow">PIC 2027 · Travel</p>
+    <h1>Visas</h1>
+    <p>Everyone except Australian citizens needs a visa or electronic travel authority to enter Australia. Check what you need early, as processing times vary.</p>
+  </div></header>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">Entry requirements</p>
+      <h2>Do I need a visa?</h2>
+      <p class="lede">What you need depends on your passport. The Department of Home Affairs Visa Finder shows which visa or travel authority you can use to attend a conference in Australia, and how to apply.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder" target="_blank" rel="noopener">Home Affairs Visa Finder ↗</a>
+        <a class="btn btn-solid" href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">Department of Home Affairs: visas ↗</a>
+      </div>
+      <p class="note" style="margin-top:24px">Visa rules and charges change, so check the Home Affairs website for current requirements before you travel.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <p class="kicker">Invitation letters</p>
+      <h2>Letter of invitation</h2>
+      <div class="prose" style="margin-top:18px">
+        <p>The organising committee can provide a letter of invitation to support your visa application. Email <a href="mailto:pic2027@monash.edu">pic2027@monash.edu</a> with:</p>
+      </div>
+      <ul class="plain-list" style="margin-top:14px">
+        <li>Your full name, exactly as in your passport</li>
+        <li>Your nationality, date of birth and passport number</li>
+        <li>Your institution and position</li>
+        <li>Whether you are presenting a talk</li>
+      </ul>
     </div>
   </section>
 </main>
@@ -925,11 +1027,11 @@ a.edition:hover::before { border-color: var(--accent); }
       </div>
       <div>
         <h4>Conference</h4>
-        <ul><li><a href="#about">About</a></li><li><a href="#program">Program</a></li><li><a href="#registration">Registration</a></li><li><a href="#abstracts">Abstracts</a></li><li><a href="images/poster/PIC_2027_poster.pdf" target="_blank" rel="noopener">Poster (PDF)</a></li></ul>
+        <ul><li><a href="#about">About</a></li><li><a href="#program">Program</a></li><li><a href="#registration">Registration</a></li><li><a href="#abstracts">Abstracts</a></li><li><a href="images/poster/PIC_2027_poster.pdf" target="_blank" rel="noopener">Poster (PDF)</a></li><li><a href="#sponsorship">Sponsorship</a></li><li><a href="#contact">Contact</a></li></ul>
       </div>
       <div>
-        <h4>Visiting</h4>
-        <ul><li><a href="#venue">Venue</a></li><li><a href="#accommodation">Accommodation</a></li><li><a href="#sponsorship">Sponsorship</a></li><li><a href="#contact">Contact</a></li></ul>
+        <h4>Travel</h4>
+        <ul><li><a href="#venue">Venue</a></li><li><a href="#getting-here">Getting to Melbourne</a></li><li><a href="#accommodation">Accommodation</a></li><li><a href="#visas">Visas</a></li></ul>
       </div>
     </div>
     <p class="foot-base">© 2027 PIC 2027 · XLVI International Symposium on Physics in Collisions · Melbourne, Australia</p>
@@ -982,6 +1084,11 @@ a.edition:hover::before { border-color: var(--accent); }
     document.querySelectorAll('.nav a, .menu-panel a').forEach(function (a) {
       if (a.getAttribute('href') === '#' + name) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
+    });
+    document.querySelectorAll('.nav-item').forEach(function (item) {
+      var parent = item.querySelector(':scope > a');
+      if (item.querySelector('.subnav a[href="#' + name + '"]') || parent.getAttribute('href') === '#' + name) parent.setAttribute('aria-current', 'page');
+      else parent.removeAttribute('aria-current');
     });
     setMenu(false);
     if (target) target.scrollIntoView();
